@@ -28,23 +28,48 @@ API Documentation: Swagger / OpenAPI
 IDE: Visual Studio 2026 / Visual Studio Code
 
 # 📂 Project Architecture
-Plaintext
-LicenFlow-Backend/
-├── Controllers/            # API Controllers handling incoming HTTP Requests
-│   ├── ApplicationsController.cs
-│   ├── DetainLicensesController.cs
-│   ├── InternationalLicensesController.cs
-│   ├── LicensesController.cs
-│   ├── PeopleController.cs
-│   ├── TestsController.cs
-│   └── UsersController.cs
-├── DTOs/                   # Data Transfer Objects for Request/Response payloads
-│   ├── DetainReleaseDTOs.cs
-│   ├── IssueLicenseDTO.cs
-│   └── UserDTO.cs
-├── Properties/             # Launch settings & environment profiles
-├── Program.cs              # Application bootstrapping, dependency injection & middleware
-└── appsettings.json        # Database connection strings & system configurations
+```Plaintext
+Controllers/
+├── ApplicationTypesController.cs
+├── CountriesController.cs
+├── DetainedLicensesController.cs
+├── DriversController.cs
+├── InternationalLicensesController.cs
+├── LicenseClassesController.cs
+├── LicensesController.cs
+├── LocalApplicationsController.cs
+├── PeopleController.cs
+├── TestAppointmentsController.cs
+├── TestsController.cs
+├── TestTypesController.cs
+├── UsersController.cs
+└── WeatherForecastController.cs
+
+DTOs/
+├── ApplicationDTO.cs
+├── ApplicationTypeDTO.cs
+├── CountryDTO.cs
+├── DetainedLicenseDTO.cs
+├── DetainReleaseDtos.cs
+├── DriverDTO.cs
+├── InternationalLicenseDTO.cs
+├── IssueLicenseDTO.cs
+├── LicenseClassDTO.cs
+├── LicenseDTO.cs
+├── LocalDrivingLicenseApplicationDTO.cs
+├── PersonDTO.cs
+├── TestAppointmentDTO.cs
+├── TestDTO.cs
+├── TestTypeDTO.cs
+└── UserDTO.cs
+
+.gitignore
+appsettings.json
+DVLD_Apl_Layer.http
+Program.cs
+```
+
+
 # ⚡ Getting Started
 ## 1. Prerequisites
 .NET SDK (v8.0 or later)
